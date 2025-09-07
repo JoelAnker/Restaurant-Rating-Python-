@@ -1,0 +1,14 @@
+import random
+
+rating = round(random.uniform(1, 5), 1)
+
+if rating > 4.5:
+    print(f"Your restaurant scored {rating}/5 stars. That's extraordinary!")
+elif rating >= 4 and rating <= 4.5:
+    print(f"Your restaurant scored {rating}/5 stars. That's excellent!")
+elif rating >= 3 and rating <= 4:
+     print(f"Your restaurant scored {rating}/5 stars. That's good!")
+elif rating >= 2 and rating <= 3:
+      print(f"Your restaurant scored {rating}/5 stars. That's fair.")
+else:
+    print(f"Your restaurant scored {rating}/5 stars. That's poor.")
